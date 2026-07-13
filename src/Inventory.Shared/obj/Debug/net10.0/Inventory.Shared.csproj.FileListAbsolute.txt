@@ -1,0 +1,11 @@
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\bin\Debug\net10.0\Inventory.Shared.deps.json
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\bin\Debug\net10.0\Inventory.Shared.dll
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\bin\Debug\net10.0\Inventory.Shared.pdb
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\Inventory.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\Inventory.Shared.AssemblyInfoInputs.cache
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\Inventory.Shared.AssemblyInfo.cs
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\Inventory.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\Inventory.Shared.dll
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\refint\Inventory.Shared.dll
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\Inventory.Shared.pdb
+C:\Users\Santosh\InventoryService\src\Inventory.Shared\obj\Debug\net10.0\ref\Inventory.Shared.dll

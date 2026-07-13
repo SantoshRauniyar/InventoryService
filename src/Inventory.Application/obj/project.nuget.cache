@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "WI/Tce7xo/g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Santosh\\InventoryService\\src\\Inventory.Application\\Inventory.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Santosh\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\Santosh\\.nuget\\packages\\fluentvalidation\\11.2.0\\fluentvalidation.11.2.0.nupkg.sha512",
+    "C:\\Users\\Santosh\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512",
+    "C:\\Users\\Santosh\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.9\\microsoft.extensions.logging.abstractions.10.0.9.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "C:\\Users\\Santosh\\InventoryService\\src\\Inventory.Application\\Inventory.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Santosh\\InventoryService\\src\\Inventory.Application\\Inventory.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
