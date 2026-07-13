@@ -1,4 +1,5 @@
 using Inventory.Domain.Entities;
+using Inventory.Shared.Dtos;
 using Microsoft.EntityFrameworkCore;
 
 namespace Inventory.Infrastructure.Persistence;
@@ -47,5 +48,13 @@ public class InventoryDbContext : DbContext
             entity.HasKey(e => e.Id);
             entity.Property(e => e.TransactionType).HasMaxLength(50).IsRequired();
         });
+
+        // Stored procedures return projection types, not persisted aggregate entities.
+        // They must be registered as keyless so EF Core can materialize FromSql results.
+        modelBuilder.Entity<ProductReadSpResult>(entity => entity.HasNoKey().ToView(null));
+        modelBuilder.Entity<ProductSpResult>(entity => entity.HasNoKey().ToView(null));
+        modelBuilder.Entity<CategorySpResult>(entity => entity.HasNoKey().ToView(null));
+        modelBuilder.Entity<SupplierSpResult>(entity => entity.HasNoKey().ToView(null));
+        modelBuilder.Entity<InventorySpResult>(entity => entity.HasNoKey().ToView(null));
     }
 }

@@ -24,34 +24,38 @@ public class SupplierRepository : ISupplierRepository
 
     public async Task<SupplierSpResult?> GetByIdAsync(int id, CancellationToken cancellationToken)
     {
-        return await _context.Set<SupplierSpResult>()
+        var results = await _context.Set<SupplierSpResult>()
             .FromSqlInterpolated($"EXEC sp_Supplier_GetById @Id = {id}")
             .AsNoTracking()
-            .FirstOrDefaultAsync(cancellationToken);
+            .ToListAsync(cancellationToken);
+        return results.FirstOrDefault();
     }
 
     public async Task<SupplierSpResult> CreateAsync(SupplierDto request, CancellationToken cancellationToken)
     {
-        return await _context.Set<SupplierSpResult>()
+        var results = await _context.Set<SupplierSpResult>()
             .FromSqlInterpolated($"EXEC sp_Supplier_Create @Name = {request.Name}, @Phone = {request.Phone}, @Email = {request.Email}, @GSTNumber = {request.GSTNumber}, @Address = {request.Address}")
             .AsNoTracking()
-            .FirstAsync(cancellationToken);
+            .ToListAsync(cancellationToken);
+        return results.First();
     }
 
     public async Task<SupplierSpResult> UpdateAsync(SupplierDto request, CancellationToken cancellationToken)
     {
-        return await _context.Set<SupplierSpResult>()
+        var results = await _context.Set<SupplierSpResult>()
             .FromSqlInterpolated($"EXEC sp_Supplier_Update @Id = {request.Id}, @Name = {request.Name}, @Phone = {request.Phone}, @Email = {request.Email}, @GSTNumber = {request.GSTNumber}, @Address = {request.Address}")
             .AsNoTracking()
-            .FirstAsync(cancellationToken);
+            .ToListAsync(cancellationToken);
+        return results.First();
     }
 
     public async Task<bool> DeleteAsync(int id, CancellationToken cancellationToken)
     {
-        var result = await _context.Set<SupplierSpResult>()
+        var results = await _context.Set<SupplierSpResult>()
             .FromSqlInterpolated($"EXEC sp_Supplier_Delete @Id = {id}")
             .AsNoTracking()
-            .FirstOrDefaultAsync(cancellationToken);
+            .ToListAsync(cancellationToken);
+        var result = results.FirstOrDefault();
         return result?.Success == true;
     }
 }
